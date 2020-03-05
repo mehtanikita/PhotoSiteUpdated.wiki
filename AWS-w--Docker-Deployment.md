@@ -1,6 +1,6 @@
 ## 1.  Intro and Purpose
-* Project: Install Simple PhotoSite in Ruby on Rails use SQLite database ONTO an Amazon EC2 instance
-* Youtube URL: 
+* Project: Install Simple PhotoSite in Ruby on Rails use SQLite database ONTO an Amazon EC2 instance via Docker
+* YouTube URL: I am having 2 YouTube videos. Part 1 - https://youtu.be/Tj9cvgONkxc and Part 2 - https://youtu.be/JjXQ1HKQ06k
 * Docker: I have installed docker via Docker Hub, first I deploy my docker file into Docker Hub after then that from command prompt I have logged in to my docker hub to pull that docker file into my AWS instance.
 
 ***
@@ -54,6 +54,7 @@ Everything is working fine in the system, but at first I have faced some difficu
 ***
 
 ## 4. YouTube URL
+I am having 2 YouTube videos. Part 1 - https://youtu.be/Tj9cvgONkxc and Part 2 - https://youtu.be/JjXQ1HKQ06k
 
 ***
 
